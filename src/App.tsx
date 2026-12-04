@@ -95,7 +95,7 @@ export default function App() {
             <Heading>Your camera's custom slots</Heading>
             <Body className="mt-6">
               Connect over USB and see what's in C1 to C7. Install a recipe into any slot, and FujiTone backs up what
-              was there first. Writing works on the X100VI and X‑E5 for now.
+              was there first.
             </Body>
           </div>
           <div className="mt-16 grid grid-cols-2 items-start gap-5 sm:gap-10 md:mt-20 md:max-w-[44rem]">

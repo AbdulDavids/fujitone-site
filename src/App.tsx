@@ -21,7 +21,7 @@ function Actions({ className }: { className?: string }) {
     <div className={cn("flex flex-wrap items-center gap-3", className)}>
       <ComingSoon />
       <Button asChild variant="outline" size="lg" className="h-12 rounded-full border-border bg-transparent px-7 text-[15px] hover:bg-accent">
-        <a href="#slots">Learn More</a>
+        <a href="#why">Learn More</a>
       </Button>
     </div>
   )
@@ -87,46 +87,22 @@ export default function App() {
           </div>
         </section>
 
-        <Separator className="mx-auto max-w-6xl" />
-
-        {/* Slots */}
-        <section id="slots" className="scroll-mt-8 mx-auto max-w-6xl px-6 py-28 md:py-36">
-          <div className="max-w-3xl">
-            <Heading>Your camera's custom slots</Heading>
-            <Body className="mt-6">
-              Connect over USB and see what's in C1 to C7. Install a recipe into any slot, and FujiTone backs up what
-              was there first.
-            </Body>
-          </div>
-          <div className="mt-16 grid grid-cols-2 items-start gap-5 sm:gap-10 md:mt-20 md:max-w-[44rem]">
-            <Screen src="screens/link.png" alt="The Link sheet: a connected X100VI with its model and connection." />
-            <Screen src="screens/detail.png" alt="A recipe with its settings and an Install button." className="mt-24" />
-          </div>
-        </section>
-
-        <Separator className="mx-auto max-w-6xl" />
-
-        {/* Transfer */}
-        <section className="mx-auto grid max-w-6xl items-center gap-16 px-6 py-28 md:grid-cols-[21rem_1fr] md:gap-24 md:py-36">
-          <div className="order-2 mx-auto w-full max-w-[19rem] md:order-1 md:max-w-none">
-            <Screen src="screens/import.png" alt="The Import Photos sheet over the Transfer tab, with USB Cable and Wi‑Fi options." />
-          </div>
-          <div className="order-1 md:order-2">
-            <Heading>Photos from the camera</Heading>
-            <Body className="mt-6">
-              Copy JPEG and RAW files into a Fujifilm album in Photos, over USB or Wi‑Fi. Nothing on the card is
-              changed.
-            </Body>
-          </div>
+        {/* Why */}
+        <section id="why" className="scroll-mt-8 mx-auto max-w-4xl px-6 py-28 text-center md:py-40">
+          <Heading className="md:text-6xl">Ever set up a film recipe on the camera itself?</Heading>
+          <Body className="mx-auto mt-8 text-xl">
+            It's a dozen settings spread across the camera's menus, changed one at a time. FujiTone lets you build
+            recipes on your iPhone and send them to the camera in one go.
+          </Body>
         </section>
 
         {/* Editor */}
         <section className="bg-[#0b0b0c] py-28 md:py-36">
           <Tabs defaultValue="tone" orientation="vertical" className="mx-auto grid max-w-6xl gap-16 px-6 md:grid-cols-[1fr_21rem] md:gap-24">
             <div>
-              <Heading>Recipes for your camera</Heading>
+              <Heading>Build your recipes</Heading>
               <Body className="mt-6">
-                Build a recipe with only the settings your camera has. The preview above them shows what each change does.
+                Pick your camera and see only the settings it has. Watch the preview change as you edit.
               </Body>
               <TabsList variant="line" className="mt-12 h-auto w-full max-w-[34rem] flex-col items-stretch gap-0 p-0">
                 {editorTabs.map((tab) => (
@@ -160,7 +136,7 @@ export default function App() {
           <div className="mx-auto grid max-w-6xl items-center gap-14 px-6 md:grid-cols-[1fr_auto] md:gap-24">
             <div>
               <h2 className="text-balance text-3xl font-semibold leading-[1.1] tracking-[-0.02em] md:text-4xl">
-                Drafting with Apple Intelligence
+                Or describe the look you want
               </h2>
               <Body className="mt-5 text-base">
                 Describe a look and Apple Intelligence drafts a recipe on your iPhone. You check it before you save it.
@@ -173,11 +149,44 @@ export default function App() {
           </div>
         </section>
 
+        {/* Slots */}
+        <section id="slots" className="scroll-mt-8 mx-auto max-w-6xl px-6 py-28 md:py-36">
+          <div className="max-w-3xl">
+            <Heading>Manage your custom slots</Heading>
+            <Body className="mt-6">
+              Connect over USB and see what's in C1 to C7. Install a recipe into any slot, and FujiTone backs up what
+              was there first.
+            </Body>
+          </div>
+          <div className="mt-16 grid grid-cols-2 items-start gap-5 sm:gap-10 md:mt-20 md:max-w-[44rem]">
+            <Screen src="screens/link.png" alt="The Link sheet: a connected X100VI with its model and connection." />
+            <Screen src="screens/detail.png" alt="A recipe with its settings and an Install button." className="mt-24" />
+          </div>
+        </section>
+
+        <Separator className="mx-auto max-w-6xl" />
+
+        {/* Transfer */}
+        <section className="mx-auto grid max-w-6xl items-center gap-16 px-6 py-28 md:grid-cols-[21rem_1fr] md:gap-24 md:py-36">
+          <div className="order-2 mx-auto w-full max-w-[19rem] md:order-1 md:max-w-none">
+            <Screen src="screens/import.png" alt="The Import Photos sheet over the Transfer tab, with USB Cable and Wi‑Fi options." />
+          </div>
+          <div className="order-1 md:order-2">
+            <Heading>Import your photos</Heading>
+            <Body className="mt-6">
+              Copy JPEG and RAW files into a Fujifilm album in Photos, over USB or Wi‑Fi. Nothing on the card is
+              changed.
+            </Body>
+          </div>
+        </section>
+
+        <Separator className="mx-auto max-w-6xl" />
+
         {/* Cameras */}
         <section className="mx-auto max-w-6xl px-6 py-28 md:py-36">
           <div className="grid gap-12 md:grid-cols-[1fr_1.4fr] md:gap-24">
             <div>
-              <Heading className="md:text-5xl">Cameras</Heading>
+              <Heading className="md:text-5xl">Use it with your camera</Heading>
               <Body className="mt-6 text-base">
                 Every X‑series body from the X‑T2 on.
               </Body>
@@ -193,6 +202,18 @@ export default function App() {
           </div>
         </section>
 
+        {/* Get it */}
+        <section className="mx-auto max-w-6xl px-6 pb-32">
+          <div className="flex flex-col items-start gap-10 border-t border-border pt-20 md:flex-row md:items-end md:justify-between">
+            <Heading className="md:text-5xl">Get FujiTone on your iPhone</Heading>
+            <div className="flex flex-wrap items-center gap-3">
+              <ComingSoon />
+              <Button asChild variant="outline" size="lg" className="h-12 rounded-full border-border bg-transparent px-7 text-[15px] hover:bg-accent">
+                <a href="pricing/">Pricing</a>
+              </Button>
+            </div>
+          </div>
+        </section>
       </main>
 
       <Footer />

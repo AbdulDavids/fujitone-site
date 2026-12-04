@@ -121,7 +121,7 @@ export default function App() {
               <div>
                 <Heading>Build your recipes</Heading>
                 <Body className="mt-6">
-                  Pick your camera and see only the settings it has. Watch the preview change as you edit.
+                  Pick your camera and see only the settings it has.
                 </Body>
                 <TabsList className="mt-10 h-11 rounded-full bg-secondary p-1">
                   {editorTabs.map((tab) => (
@@ -153,8 +153,7 @@ export default function App() {
                   Or describe the look you want
                 </h2>
                 <Body className="mt-5 text-base">
-                  Describe a look and Apple Intelligence drafts a recipe on your iPhone. You check it before you save
-                  it.
+                  Apple Intelligence drafts the recipe, on your iPhone.
                 </Body>
               </div>
               <div className="mx-auto grid w-full max-w-[26rem] grid-cols-2 gap-5">
@@ -172,8 +171,7 @@ export default function App() {
             <div className="max-w-3xl">
               <Heading>Manage your custom slots</Heading>
               <Body className="mt-6">
-                Connect over USB and see what's in C1 to C7. Install a recipe into any slot, and FujiTone backs up what
-                was there first.
+                Connect over USB to see what's in C1 to C7. FujiTone backs up a slot before it writes to it.
               </Body>
             </div>
             <div className="mt-16 grid grid-cols-2 items-start gap-5 sm:gap-10 md:mt-20 md:max-w-[44rem]">

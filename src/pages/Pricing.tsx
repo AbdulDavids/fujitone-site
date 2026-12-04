@@ -19,7 +19,7 @@ export default function Pricing() {
             <p className="mt-6 text-lg font-medium">FujiTone</p>
             <h1 className="mt-6 text-[clamp(4.5rem,12vw,9rem)] font-semibold leading-none tracking-[-0.05em]">$9.99</h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              Pay once. No subscription, and every update is included.
+              Pay once. Every update is included.
             </p>
             <div className="mt-10">
               <ComingSoon />

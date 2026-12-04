@@ -135,6 +135,8 @@
 
 html {
   scroll-behavior: smooth;
+  /* No grey box over links and buttons when tapped in iOS Safari. */
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* A faint field of coloured dots, like the app's recipe grid: hues run across, brightness falls

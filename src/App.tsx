@@ -2,8 +2,7 @@ import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { cn } from "@/lib/utils"
-
-const GITHUB_URL = "https://github.com/AbdulDavids" // TODO: link the FujiTone app repository once it is public
+import { Body, ComingSoon, Footer, Heading, Nav } from "@/components/site"
 
 /** A screenshot with the iPhone's screen corners. No device frame. */
 function Screen({ src, alt, className }: { src: string; alt: string; className?: string }) {
@@ -16,27 +15,13 @@ function Screen({ src, alt, className }: { src: string; alt: string; className?:
   )
 }
 
-function Heading({ children, className }: { children: React.ReactNode; className?: string }) {
-  return (
-    <h2 className={cn("text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.025em] md:text-6xl", className)}>
-      {children}
-    </h2>
-  )
-}
-
-function Body({ children, className }: { children: React.ReactNode; className?: string }) {
-  return <p className={cn("max-w-[34rem] text-pretty text-lg leading-relaxed text-muted-foreground", className)}>{children}</p>
-}
-
-/** "Coming soon" in the primary style, with GitHub as the inverse button beside it. */
+/** "Coming soon" in the primary style, with Learn More as the inverse button beside it. */
 function Actions({ className }: { className?: string }) {
   return (
     <div className={cn("flex flex-wrap items-center gap-3", className)}>
-      <span className="inline-flex h-12 items-center rounded-full bg-primary px-7 text-[15px] font-medium text-primary-foreground">
-        Coming soon
-      </span>
+      <ComingSoon />
       <Button asChild variant="outline" size="lg" className="h-12 rounded-full border-border bg-transparent px-7 text-[15px] hover:bg-accent">
-        <a href={GITHUB_URL}>View on GitHub</a>
+        <a href="#slots">Learn More</a>
       </Button>
     </div>
   )
@@ -78,10 +63,10 @@ const cameras = [
 export default function App() {
   return (
     <div className="min-h-svh overflow-x-clip">
-
+      <Nav root="./" />
       <main>
         {/* Hero */}
-        <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-10 md:min-h-svh md:grid-cols-[1fr_auto] md:gap-16 md:py-8">
+        <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-10 md:min-h-[calc(100svh-4rem)] md:grid-cols-[1fr_auto] md:gap-16 md:py-8">
           <div>
             <img src="icon.png" alt="" className="mb-8 size-20 rounded-[22%] ring-1 ring-white/15 md:size-24" />
             <h1 className="text-[clamp(3.5rem,min(8vw,12svh),7rem)] font-semibold leading-none tracking-[-0.04em]">
@@ -92,7 +77,7 @@ export default function App() {
             </Body>
             <Actions className="mt-10" />
           </div>
-          <div className="mx-auto flex flex-row-reverse items-end [--h:min(calc(100vw-3rem),34rem)] md:[--h:min(calc(100svh-8rem),42rem,48vw)]">
+          <div className="mx-auto flex flex-row-reverse items-end [--h:min(calc(100vw-3rem),34rem)] md:[--h:min(calc(100svh-10rem),42rem,48vw)]">
             <Screen className="relative z-10 h-[var(--h)] w-auto max-w-none" src="screens/slots.png" alt="The Slots tab: the seven custom slots on a connected camera, each with its recipe." />
             <img
               src="x100v.webp"
@@ -105,7 +90,7 @@ export default function App() {
         <Separator className="mx-auto max-w-6xl" />
 
         {/* Slots */}
-        <section className="mx-auto max-w-6xl px-6 py-28 md:py-36">
+        <section id="slots" className="scroll-mt-8 mx-auto max-w-6xl px-6 py-28 md:py-36">
           <div className="max-w-3xl">
             <Heading>Your camera's custom slots</Heading>
             <Body className="mt-6">
@@ -208,24 +193,9 @@ export default function App() {
           </div>
         </section>
 
-        {/* Pricing */}
-        <section id="pricing" className="mx-auto max-w-6xl px-6 pb-32">
-          <div className="grid items-end gap-10 border-t border-border pt-20 md:grid-cols-[1fr_auto]">
-            <div>
-              <p className="text-[clamp(4rem,10vw,8rem)] font-semibold leading-none tracking-[-0.045em]">$9.99</p>
-              <Body className="mt-6">Pay once. No subscription, and every update is included.</Body>
-            </div>
-            <Actions />
-          </div>
-        </section>
       </main>
 
-      <footer className="mx-auto max-w-6xl px-6 pb-12 text-xs leading-relaxed text-muted-foreground">
-        <p className="max-w-2xl">
-          FujiTone is built on FujiKit, an independent open-source project. Neither is made by or affiliated with FUJIFILM.
-          Fujifilm, X‑T4, X100VI and the names of film simulations are trademarks of FUJIFILM Corporation.
-        </p>
-      </footer>
+      <Footer />
     </div>
   )
 }

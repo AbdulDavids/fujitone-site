@@ -1,6 +1,36 @@
+import { StarIcon } from "lucide-react"
+
+import {
+  GithubStars,
+  GithubStarsIcon,
+  GithubStarsLogo,
+  GithubStarsNumber,
+  GithubStarsParticles,
+} from "@/components/animate-ui/primitives/animate/github-stars"
 import { cn } from "@/lib/utils"
 
-export const GITHUB_URL = "https://github.com/AbdulDavids" // TODO: link the FujiTone app repository once it is public
+/** The repository the GitHub link and star count point to. Swap in the app's repository once it's public. */
+export const GITHUB_REPO = { username: "AbdulDavids", repo: "fujitone-site" }
+export const GITHUB_URL = `https://github.com/${GITHUB_REPO.username}/${GITHUB_REPO.repo}`
+
+/** Animate UI's GitHub Stars: the logo, a count that slides up to the repository's stars, and a star that bursts when it lands. */
+function GitHubLink() {
+  return (
+    <GithubStars asChild {...GITHUB_REPO}>
+      <a
+        href={GITHUB_URL}
+        aria-label="FujiTone on GitHub"
+        className="inline-flex h-8 items-center gap-1.5 rounded-full border border-border px-3 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground [&_svg]:size-4"
+      >
+        <GithubStarsLogo />
+        <GithubStarsNumber className="tabular-nums" />
+        <GithubStarsParticles className="text-yellow-500">
+          <GithubStarsIcon icon={StarIcon} size={15} className="fill-neutral-700 stroke-neutral-700" activeClassName="text-yellow-500" />
+        </GithubStarsParticles>
+      </a>
+    </GithubStars>
+  )
+}
 
 /** Pages live at different depths, so links and images are relative to the site's root: "./" or "../". */
 type Root = { root: string }
@@ -16,7 +46,7 @@ export function Nav({ root }: Root) {
       <nav className="flex items-center gap-6">
         <a href={`${root}pricing/`} className={link}>Pricing</a>
         <a href={`${root}privacy/`} className={link}>Privacy</a>
-        <a href={GITHUB_URL} className={link}>GitHub</a>
+        <GitHubLink />
       </nav>
     </header>
   )

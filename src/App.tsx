@@ -86,7 +86,7 @@ export default function App() {
                 <Actions className="mt-10" />
               </Enter>
             </div>
-            <div className="mx-auto flex flex-row-reverse items-end [--h:min(calc(100vw-3rem),34rem)] md:[--h:min(calc(100svh-10rem),42rem,48vw)]">
+            <div className="flex w-full min-w-0 flex-row-reverse items-end [--h:min(112vw,30rem)] md:mx-auto md:w-auto md:[--h:min(calc(100svh-10rem),42rem,48vw)]">
               <Enter delay={0.2} y={48} className="relative z-10">
                 <Screen
                   className="relative z-10 h-[var(--h)] w-auto max-w-none"
@@ -98,14 +98,14 @@ export default function App() {
                 <img
                   src="x100v.webp"
                   alt="A Fujifilm X100V."
-                  className="mb-[calc(var(--h)*0.04)] -mr-[calc(var(--h)*0.26)] block w-[calc(var(--h)*0.76)] max-w-none"
+                  className="mb-[calc(var(--h)*0.04)] -mr-[calc(var(--h)*0.3)] block w-[calc(var(--h)*0.76)] max-w-none [mask-image:linear-gradient(to_right,transparent,black_14%)] md:-mr-[calc(var(--h)*0.26)]"
                 />
               </Enter>
             </div>
           </section>
 
           {/* Why */}
-          <Section id="why" className="relative scroll-mt-8 overflow-hidden px-6 py-28 text-center md:py-40">
+          <Section id="why" className="relative scroll-mt-8 overflow-hidden px-6 py-20 text-center md:py-40">
             <div aria-hidden className="dot-field absolute inset-0" />
             <div className="relative mx-auto max-w-4xl">
               <Heading className="md:text-6xl">Ever set up a film recipe on the camera itself?</Heading>
@@ -116,7 +116,7 @@ export default function App() {
           </Section>
 
           {/* Editor */}
-          <Section className="bg-[#0b0b0c] py-28 md:py-36">
+          <Section className="bg-[#0b0b0c] py-20 md:py-36">
             <Tabs
               defaultValue="tone"
               orientation="vertical"
@@ -155,7 +155,7 @@ export default function App() {
           </Section>
 
           {/* Apple Intelligence — secondary */}
-          <Section className="bg-[#0b0b0c] py-24 md:py-28">
+          <Section className="bg-[#0b0b0c] py-20 md:py-28">
             <div className="mx-auto grid max-w-6xl items-center gap-14 px-6 md:grid-cols-[1fr_auto] md:gap-24">
               <div>
                 <h2 className="text-balance text-3xl font-semibold leading-[1.1] tracking-[-0.02em] md:text-4xl">
@@ -177,7 +177,7 @@ export default function App() {
           </Section>
 
           {/* Slots */}
-          <Section id="slots" className="scroll-mt-8 mx-auto max-w-6xl px-6 py-28 md:py-36">
+          <Section id="slots" className="scroll-mt-8 mx-auto max-w-6xl px-6 py-20 md:py-36">
             <div className="max-w-3xl">
               <Heading>Manage your custom slots</Heading>
               <Body className="mt-6">
@@ -217,7 +217,7 @@ export default function App() {
           <Separator className="mx-auto max-w-6xl" />
 
           {/* Cameras */}
-          <Section className="mx-auto max-w-6xl px-6 py-28 md:py-36">
+          <Section className="mx-auto max-w-6xl px-6 py-20 md:py-36">
             <div className="grid gap-12 md:grid-cols-[1fr_1.4fr] md:gap-24">
               <div>
                 <Heading className="md:text-5xl">Use it with your camera</Heading>

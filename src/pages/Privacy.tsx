@@ -23,7 +23,7 @@ const sections = [
   },
   {
     title: "This website",
-    body: "This site doesn't use cookies or analytics. It's hosted on Cloudflare Pages, which may log visitors' IP addresses for security. The GitHub button loads the repository's star count from GitHub, so GitHub sees that request too.",
+    body: "This site doesn't use cookies or analytics. It's hosted on Cloudflare Pages, with a copy on GitHub Pages, and both may log visitors' IP addresses for security. The GitHub button loads the repository's star count from GitHub, so GitHub sees that request too.",
   },
 ]
 

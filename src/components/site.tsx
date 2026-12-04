@@ -26,7 +26,9 @@ export function Footer() {
   return (
     <footer className="mx-auto max-w-6xl px-6 pb-12 text-xs leading-relaxed text-muted-foreground">
       <p className="max-w-2xl">
-        FujiTone is built on FujiKit, an independent open-source project. Neither is made by or affiliated with FUJIFILM.
+        FujiTone is built on{" "}
+        <a className="underline underline-offset-2 hover:text-foreground" href="https://github.com/maam00/fujikit">FujiKit</a>,
+        an independent open-source project. Neither is made by or affiliated with FUJIFILM.
         Fujifilm, X‑T4, X100VI and the names of film simulations are trademarks of FUJIFILM Corporation.
       </p>
     </footer>

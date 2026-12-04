@@ -199,8 +199,7 @@ export default function App() {
             <div className="order-1 md:order-2">
               <Heading>Import your photos</Heading>
               <Body className="mt-6">
-                Copy JPEG and RAW files into a Fujifilm album in Photos, over USB or Wi‑Fi. Nothing on the card is
-                changed.
+                Copy JPEG and RAW files into a Fujifilm album in Photos, over USB or Wi‑Fi.
               </Body>
             </div>
           </Section>

@@ -153,7 +153,7 @@ export default function App() {
                   Or describe the look you want
                 </h2>
                 <Body className="mt-5 text-base">
-                  Apple Intelligence drafts the recipe, on your iPhone.
+                  <span className="ai-shimmer font-medium">Apple Intelligence</span> drafts the recipe, on your iPhone.
                 </Body>
               </div>
               <div className="mx-auto grid w-full max-w-[26rem] grid-cols-2 gap-5">

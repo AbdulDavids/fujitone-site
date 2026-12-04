@@ -153,3 +153,25 @@ html {
   mask-position: center;
   mask-composite: intersect;
 }
+
+/* Apple Intelligence's colours, drifting slowly across the text. */
+.ai-shimmer {
+  background: linear-gradient(90deg, #f5a25d, #ec6a9b, #b07cf0, #5fa8f5, #ec6a9b, #f5a25d);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: ai-shimmer 6s linear infinite;
+}
+
+@keyframes ai-shimmer {
+  to {
+    background-position: 300% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-shimmer {
+    animation: none;
+  }
+}

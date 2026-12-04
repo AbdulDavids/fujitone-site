@@ -136,3 +136,18 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* A faint field of coloured dots, like the app's recipe grid: hues run across, brightness falls
+   from top to bottom, and the whole field fades out toward the edges. */
+.dot-field {
+  background:
+    linear-gradient(to bottom, transparent 10%, rgb(0 0 0 / 0.75) 100%),
+    linear-gradient(90deg, #d98b6c, #d9b36c, #94b47c, #6cabb8, #7c88cc, #b77cb0, #d98b6c);
+  opacity: 0.38;
+  mask-image:
+    radial-gradient(circle, #000 2.4px, transparent 3px),
+    radial-gradient(ellipse 60% 55% at center, #000 30%, transparent 100%);
+  mask-size: 30px 30px, 100% 100%;
+  mask-position: center;
+  mask-composite: intersect;
+}

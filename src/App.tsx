@@ -105,11 +105,14 @@ export default function App() {
           </section>
 
           {/* Why */}
-          <Section id="why" className="scroll-mt-8 mx-auto max-w-4xl px-6 py-28 text-center md:py-40">
-            <Heading className="md:text-6xl">Ever set up a film recipe on the camera itself?</Heading>
-            <Body className="mx-auto mt-8 text-xl">
-              FujiTone lets you build recipes on your iPhone and send them to the camera in one go.
-            </Body>
+          <Section id="why" className="relative scroll-mt-8 overflow-hidden px-6 py-28 text-center md:py-40">
+            <div aria-hidden className="dot-field absolute inset-0" />
+            <div className="relative mx-auto max-w-4xl">
+              <Heading className="md:text-6xl">Ever set up a film recipe on the camera itself?</Heading>
+              <Body className="mx-auto mt-8 text-xl">
+                FujiTone lets you build recipes on your iPhone and send them to the camera in one go.
+              </Body>
+            </div>
           </Section>
 
           {/* Editor */}

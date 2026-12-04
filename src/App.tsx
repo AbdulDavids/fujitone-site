@@ -39,21 +39,18 @@ const editorTabs = [
     label: "Film",
     src: "screens/film.png",
     alt: "The Film tab: film simulation, Color, grain and Color Chrome settings under the preview.",
-    text: "Film simulation, Color, grain and Color Chrome.",
   },
   {
     value: "wb",
     label: "WB",
     src: "screens/wb.png",
     alt: "The WB tab: a Kelvin slider from cooler to warmer, and a grid of tinted dots for the white balance shift.",
-    text: "A Kelvin slider and a red–blue shift pad.",
   },
   {
     value: "tone",
     label: "Tone",
     src: "screens/tone.png",
     alt: "The Tone tab: a tone curve above the Highlight, Shadow and Dynamic Range settings.",
-    text: "Highlight, Shadow and dynamic range, drawn as a curve.",
   },
 ]
 
@@ -119,7 +116,6 @@ export default function App() {
           <Section className="bg-[#0b0b0c] py-20 md:py-36">
             <Tabs
               defaultValue="tone"
-              orientation="vertical"
               className="mx-auto grid max-w-6xl gap-16 px-6 md:grid-cols-[1fr_21rem] md:gap-24"
             >
               <div>
@@ -127,19 +123,14 @@ export default function App() {
                 <Body className="mt-6">
                   Pick your camera and see only the settings it has. Watch the preview change as you edit.
                 </Body>
-                <TabsList variant="line" className="mt-12 h-auto w-full max-w-[34rem] flex-col items-stretch gap-0 p-0">
+                <TabsList className="mt-10 h-11 rounded-full bg-secondary p-1">
                   {editorTabs.map((tab) => (
                     <TabsTrigger
                       key={tab.value}
                       value={tab.value}
-                      className="group h-auto flex-col items-start gap-1.5 rounded-none border-0 border-t border-border px-0 py-5 text-left whitespace-normal after:hidden data-active:bg-transparent"
+                      className="h-full rounded-full px-6 text-[15px] text-muted-foreground data-active:bg-accent data-active:text-foreground"
                     >
-                      <span className="text-base font-medium text-muted-foreground transition-colors group-data-[state=active]:text-foreground">
-                        {tab.label}
-                      </span>
-                      <span className="hidden text-[15px] leading-relaxed font-normal text-muted-foreground group-data-[state=active]:block">
-                        {tab.text}
-                      </span>
+                      {tab.label}
                     </TabsTrigger>
                   ))}
                 </TabsList>
